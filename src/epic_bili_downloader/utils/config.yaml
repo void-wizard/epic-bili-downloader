@@ -1,0 +1,13 @@
+login:
+  auto_login: true
+
+download:
+  download_path: ""
+
+video:
+  codec: "h264"
+  quality: "1080"
+
+audio:
+  codec: "aac"
+  quality: "128k"

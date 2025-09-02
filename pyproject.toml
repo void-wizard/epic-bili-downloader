@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "epic-bili-downloader"
+version = "0.1.0"
+description = "B站视频下载工具"
+authors = ["void-wizard"]
+readme = "README.md"
+packages = [{include = "epic_bili_downloader", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.13"
+requests = "^2.32.4"
+pyyaml = "^6.0.2"
+qrcode = "^8.2"
+rich = "^14.1.0"
+fastapi = "^0.116.1"
+imageio-ffmpeg = "^0.6.0"
+matplotlib = "^3.10.6"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0"
+
+[tool.poetry.scripts]
+ebd = "epic_bili_downloader.main:main"
+epicbd = "epic_bili_downloader.main:main"
+epic-bilidown = "epic_bili_downloader.main:main"
+
+[build-system]
+requires = ["poetry-core"]
